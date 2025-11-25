@@ -15,23 +15,46 @@ body {
     background-color: #f3f7f9;
 }
 
-.nav a, .doc a {
+.nav a {
+    color: #000;
+}
+
+.doc a {
     color: #005f87;
 }
 
-.nav a:hover, .doc a:hover {
+a:hover {
     text-decoration: underline;
+    text-decoration-color: #30a877;
+    text-decoration-thickness: 2px;
+}
+
+.toc .toc-menu a:hover {
+    text-decoration: underline;
+    color: #000;
 }
 
 .toc .toc-menu a {
-    color: #335767;
+    color: #000;
 }
 
 .toc .toc-menu a.is-active {
     border-left-color: #005f87;
 }
 
-.doc h1, .doc h2, .doc h3, .doc h4, .doc h5, .doc h6 {
+.doc h1 {
+    color: #002d41;
+}
+
+.doc h2, .doc h3, .doc h4, .doc h5, .doc h6 {
+    color: #002d41;
+}
+
+.nav-menu h3.title a {
+    color: #002d41;
+}
+
+.toc .toc-menu h3 {
     color: #002d41;
 }
 
@@ -77,8 +100,11 @@ img {
 
 @media screen and (min-width: 1024px) {
     .navbar-end .navbar-item.has-dropdown:hover .navbar-link, .navbar-end .navbar-link:hover, .navbar-end>a.navbar-item:hover {
+        text-decoration: underline;
+        text-decoration-color: #30a877;
+        text-decoration-thickness: 2px;
         background-color: transparent;
-        background: #e6eff4;
+        /* background: #6b9bb8; */
         color: #333;
     }
 
